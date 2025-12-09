@@ -1,0 +1,61 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+**/.idea/
+
+# Eclipse
+.settings/
+.project
+.classpath
+bin/
+
+# Maven
+target/
+!mvnw
+!mvnw.cmd
+!.mvn/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+!logs/.gitkeep
+
+# Application
+*.jar
+*.war
+*.ear
+
+# Temp files
+*.tmp
+*.temp
+*.orig
+*.rej
+
+# Databases
+*.db
+*.sqlite
+*.mv.db
+*.h2.db
+
+# Uploads / cache
+uploads/
+cache/
+tmp/
+
+# Env files
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!*.env.example
+
+# Gradle (если вдруг)
+build/
